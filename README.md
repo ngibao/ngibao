@@ -37,4 +37,4 @@ Java Core exercises and practice covering OOP, Collections Framework, and other 
 
 - Email: ngbao840@gmail.com
 - GitHub: [github.com/ngibaooo](https://github.com/ngibaooo)
-- Linkedln: https://www.linkedin.com/in/b%E1%BA%A3o-gia-8692a5300/
+- Linkedln: [https://www.linkedin.com/in/b%E1%BA%A3o-gia-8692a5300/](https://www.linkedin.com/in/ngibao)
