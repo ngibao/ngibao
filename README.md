@@ -1,4 +1,4 @@
-# Bao Ngo
+# Bao Ngo Gia
 
 **Java Backend Developer | Information Technology Student**
 
