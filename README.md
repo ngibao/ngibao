@@ -8,10 +8,11 @@ I have worked with Java and Spring Boot through academic projects and personal p
 
 ### Technologies
 
-- **Languages:** Java, SQL
-- **Backend:** Spring Boot, Spring Data JPA, RESTful APIs
-- **Database & Cache:** PostgreSQL, MySQL, Redis
-- **Tools & Infrastructure:** Git, Docker, Postman, AWS
+- **Programming Languages:** Java, SQL
+- **Backend Development:** Spring Boot, Spring Data JPA, Spring Security, RESTful APIs
+- **Databases & Caching:** PostgreSQL, MySQL, Redis
+- **Architecture & Design:** Layered Architecture, MVC, Dependency Injection, DTO Pattern
+- **Tools & DevOps:** Git, GitHub, Docker, Postman, AWS
 
 ### Projects
 
